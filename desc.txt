@@ -1,0 +1,1 @@
+Built an AI-powered support ticket system with human-in-the-loop approval, prompt injection protection, JWT authentication, PostgreSQL persistence, and secure SMTP email delivery. Deployed using Docker with production-ready architecture.
